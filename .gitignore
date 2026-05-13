@@ -1,0 +1,20 @@
+# Credentials — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Playwright
+playwright/.local-browsers/
+
+# Output CSVs
+*.csv
+
+# macOS
+.DS_Store
